@@ -203,6 +203,14 @@ people:
     - title: google
       url: https://scholar.google.com/citations?user=NYI5GP8AAAAJ
 
+- name: Stephen Smith (alum 2011)
+  pic: stephen
+  position: Postdoc
+  description: Phylogenetics, phylogenomics, and phyloinformatics tools.
+  social:
+    - title: github
+      url: https://github.com/blackrim
+
 - name: Mark Howison (alum)
   pic: mark
   position: Application Scientist
