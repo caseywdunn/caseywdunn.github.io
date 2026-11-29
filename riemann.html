@@ -256,6 +256,15 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
   </div>
   <div class="lab" id="lab4c"></div>
   <div class="text">
+    <h3>How the extended function is computed</h3>
+    <p>If the sum no longer gives the answer to the left of the wall, what does? Two formulas cover the whole plane between them.</p>
+    <p>Where the real part is greater than 0, an alternating version of the same sum works:</p>
+    <div class="formula">ζ(<i>s</i>) = <span class="fr"><span><span class="fr"><span>1</span><span>1<sup><i>s</i></sup></span></span> − <span class="fr"><span>1</span><span>2<sup><i>s</i></sup></span></span> + <span class="fr"><span>1</span><span>3<sup><i>s</i></sup></span></span> − <span class="fr"><span>1</span><span>4<sup><i>s</i></sup></span></span> + ⋯</span><span>1 − 2<sup>1−<i>s</i></sup></span></span></div>
+    <p>The alternating signs make the terms partly cancel, so this sum settles in a wider region than the original: everything to the right of the vertical axis, including the strip between real part 0 and 1 that chapter 5 is about. The formula cannot be used where the bottom of the fraction is zero. That happens at <i>s</i> = 1, where ζ really does shoot off to infinity, and at isolated points spaced out directly above and below it, where ζ is perfectly ordinary and only this way of writing it fails.</p>
+    <p>For everything else, Riemann’s <strong>functional equation</strong> relates the value at <i>s</i> to the value at 1 − <i>s</i>:</p>
+    <div class="formula">ζ(<i>s</i>) = 2<sup><i>s</i></sup> · π<sup><i>s</i>−1</sup> · sin(π<i>s</i>⁄2) · Γ(1 − <i>s</i>) · ζ(1 − <i>s</i>)</div>
+    <p>Γ is the gamma function, which extends factorials to numbers that are not whole: Γ(<i>n</i>) = (<i>n</i> − 1)! for every whole number <i>n</i> from 1 up. The equation is not circular. If the real part of <i>s</i> is 0 or less, the real part of 1 − <i>s</i> is 1 or more, so the ζ on the right-hand side is one that the first formula, or the original sum, already computes.</p>
+    <p>Swapping <i>s</i> and 1 − <i>s</i> is a half-turn about the point ½, so the equation ties the values on one side of the vertical line at real part ½ to the values on the other. That line is the subject of chapter 5.</p>
     <h3>First look at zeros: the horizontal axis</h3>
     <p>Now that the whole plane is open we can ask Riemann’s question: where does ζ output exactly zero? Start with the simplest line: the negative part of the horizontal axis, where the imaginary part is 0.</p>
     <p>Below, a line runs along that axis from −11 to −1.5, and the output plane is zoomed in about a hundred times. On this line the outputs are ordinary real numbers, so the output stays flat on its own horizontal axis and folds back over itself. Follow the moving dot instead of the colours: it slides left and right, and each time it passes through the gold ring, ζ is exactly zero.</p>
@@ -274,7 +283,7 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
     <div class="read" id="r4b"></div>
   </div>
   <div class="text">
-    <p>The curve crosses zero at −2, −4, −6, −8 and every negative even number after that. These are called the <strong>trivial zeros</strong>: they are completely understood, and they follow from a symmetry of the extended function. (Zoom out to see how small the wiggles are near −2 and how quickly they grow further left.)</p>
+    <p>The curve crosses zero at −2, −4, −6, −8 and every negative even number after that. These are called the <strong>trivial zeros</strong>: they are completely understood, and they come straight from the functional equation above. Its factor sin(π<i>s</i>⁄2) is zero whenever <i>s</i> is an even number, and at the negative even numbers nothing else in the product is large enough to cancel it. (At the positive even numbers the Γ factor shoots off to infinity and cancels the zero, which is why 2, 4, 6, … are not zeros.) (Zoom out to see how small the wiggles are near −2 and how quickly they grow further left.)</p>
     <p>Compare this with chapter 3, where 0 sat in the grey part of the output plane and the sum had no zeros. After the analytic continuation the image contains 0: the extended function reaches it at each of these inputs, and at more that chapter 5 looks at.</p>
     <p>Two standard terms describe how a function’s inputs and outputs match up. A function is <strong>surjective</strong> if every point of the codomain is hit by at least one input, so that the image is the whole codomain. It is <strong>injective</strong> if no output is hit twice: two different inputs always give two different outputs. The extended ζ is surjective: every complex number, 0 included, is the output of some input. It is not injective: −2 and −4 are different inputs with the same output, 0. In fact every output is reached from infinitely many inputs.</p>
   </div>
