@@ -424,6 +424,9 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
     <h3>Move 2: Chebyshev’s idea</h3>
     <p>In the 1850s Chebyshev found a way to bound a count of primes from above. It rests on one observation: if a whole number is divisible by several different primes, it is at least as large as their product. So a limit on how big a number is also limits the primes that divide it.</p>
     <p>The cleanest example, due to Erdős, uses the number of ways to choose <i>n</i> things from 2<i>n</i>. Every prime between <i>n</i> and 2<i>n</i> divides that number, and the number is smaller than 4<sup><i>n</i></sup>. So the product of all primes between <i>n</i> and 2<i>n</i> is smaller than 4<sup><i>n</i></sup>.</p>
+    <p>Take <i>n</i> = 6. The number of ways to choose 6 things from 12 is</p>
+    <div class="formula"><span class="fr"><span>12 × 11 × 10 × 9 × 8 × 7</span><span>6 × 5 × 4 × 3 × 2 × 1</span></span> = <span class="fr"><span>665,280</span><span>720</span></span> = 924</div>
+    <p>The primes between 6 and 12 are 7 and 11. Both appear on the top of the fraction. Every number on the bottom is smaller than 7, so nothing there can cancel them, and both must still divide the answer. They do: 924 = 2 × 2 × 3 × 7 × 11. So 924 is at least 7 × 11 = 77. On the other side, 924 is smaller than 4<sup>6</sup> = 4,096. Putting the two together, 7 × 11 is smaller than 4,096, and the same reasoning works for every <i>n</i>. The figure below does it for other values of <i>n</i>.</p>
   </div>
   <div class="lab" id="lab7b">
     <div class="row"><div class="ctl"><label for="n7"><i>n</i></label><input id="n7" type="range" min="2" max="120" step="1" value="12"><output id="n7o"></output></div></div>
