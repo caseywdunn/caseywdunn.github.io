@@ -55,6 +55,8 @@ section.ch{padding:3.2rem 0 1rem;border-top:1px solid var(--line)}
 .ch h2 .n{font-family:var(--ui);font-size:.95rem;font-weight:600;color:var(--accent);display:block;margin-bottom:.35rem;font-variant-numeric:tabular-nums}
 .ch h3{font-family:var(--ui);font-weight:600;font-size:1.02rem;margin:2.2rem 0 .5rem}
 .ch p{margin:0 0 1rem}
+.ch ul{margin:0 0 1rem;padding-left:1.3rem;max-width:41rem}
+.ch li{margin:0 0 .45rem}
 .formula{font-size:1.42rem;margin:1.3rem 0 1.4rem;overflow-x:auto;white-space:nowrap;padding:.2rem 0}
 .formula i,.m{font-style:italic}
 .pwf{display:flex;align-items:stretch;gap:.35em;font-size:1.2rem}
@@ -296,8 +298,21 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
 <section class="ch" id="zeros">
   <h2><span class="n">Chapter 5</span>The other zeros, and the line they seem to sit on</h2>
   <div class="text">
-    <p>In addition to the trivial zeros on the real number line to the left of 0, ζ has infinitely many other zeros. It was proved long ago that all of them lie inside the narrow vertical strip where the real part is between 0 and 1: the “critical strip”. This strip sits just to the left of the domain of the original sum, in a region that only became available through analytic continuation.</p>
-    <p>Below, a vertical line runs up through that strip. Start it at real part ½ and look at the right-hand plane: the output curve swings through the centre, zero, over and over. Then nudge the line sideways with the slider for the real part of the line.</p>
+    <p>Chapter 4 wrote the extended function as three recipes, one for each vertical band of the input plane. The question of where ζ is zero has a different answer in each band, so take them one at a time.</p>
+    <p><strong>Real part greater than 1: no zeros.</strong> This is the band of the original sum. Chapter 3 showed that 0 lies in the grey part of its output plane: no input in this band gives the output 0.</p>
+    <p><strong>Real part 0 or less: the zeros can be solved for.</strong> Here the recipe is the functional equation, which is a product of five factors:</p>
+    <div class="formula">ζ(<i>s</i>) = 2<sup><i>s</i></sup> · π<sup><i>s</i>−1</sup> · sin(π<i>s</i>⁄2) · Γ(1 − <i>s</i>) · ζ(1 − <i>s</i>)</div>
+    <p>A product is zero only when one of its factors is zero, so set each factor to 0 in turn.</p>
+    <ul>
+      <li>2<sup><i>s</i></sup> and π<sup><i>s</i>−1</sup> are powers of positive numbers. A power of a positive number is never zero.</li>
+      <li>Γ is never zero anywhere.</li>
+      <li>ζ(1 − <i>s</i>) is never zero in this band. When the real part of <i>s</i> is 0 or less, the real part of 1 − <i>s</i> is 1 or more. That is the band just shown to have no zeros, together with the wall itself, where the absence of zeros was proved in 1896.</li>
+      <li>That leaves sin(π<i>s</i>⁄2). A sine is zero exactly when its angle is a whole multiple of π, so π<i>s</i>⁄2 = π<i>k</i> for a whole number <i>k</i>, which rearranges to <i>s</i> = 2<i>k</i>: the even numbers.</li>
+    </ul>
+    <p>The even numbers in this band are 0, −2, −4, −6, … One of them has to be thrown out. At <i>s</i> = 0 the last factor is ζ(1), which shoots off to infinity, and that cancels the zero of the sine: ζ(0) works out to −½. Every other one survives, so the zeros in this band are exactly −2, −4, −6, …, the trivial zeros from chapter 4. Ordinary algebra found all of them.</p>
+    <p><strong>Real part between 0 and 1: infinitely many zeros, and no formula.</strong> This band is called the <strong>critical strip</strong>, and the recipe here is the alternating sum divided by 1 − 2<sup>1−<i>s</i></sup>. A fraction is zero only when its top is zero, so ζ is zero wherever the alternating sum is. It has been known since Riemann’s time that this happens infinitely often in the strip. These are the <strong>non-trivial zeros</strong>.</p>
+    <p>Why not solve for them, as we just did on the left? Setting the alternating sum to 0 asks for an infinite chain of arrows, like the one in chapter 3, to close up exactly on the centre. The unknown <i>s</i> sits in the exponent of every term, and each term has a different base: 2, 3, 4, 5 and so on. The usual moves of algebra, such as taking a logarithm or substituting one new variable for a repeated piece, need the unknown to appear in one place or in one repeated form. Here it appears in infinitely many unrelated forms, because the rates at which the arrows turn, set by the logarithms of 2, 3, 5 and the other primes, share no common unit. Even the first three terms on their own, 1 − 1⁄2<sup><i>s</i></sup> + 1⁄3<sup><i>s</i></sup> = 0, have no solution that can be written down as a formula.</p>
+    <p>So instead of solving for these zeros we look for them. Below, a vertical line runs up through the strip. Start it at real part ½ and look at the right-hand plane: the output curve swings through the centre, zero, over and over. Then nudge the line sideways with the slider for the real part of the line.</p>
   </div>
   <div class="lab" id="lab5">
     <div class="row">
@@ -311,12 +326,11 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
   </div>
   <div class="text">
     <p>At exactly ½ the curve hits zero at heights 14.13, 21.02, 25.01, 30.42, … Move the line to 0.45 or 0.55 and the curve passes close to zero each time without reaching it.</p>
-    <p class="key">This brings us to the <strong>Riemann Hypothesis</strong>: every one of these non-trivial zeros has real part exactly ½, with no exceptions however far up the line you go.</p>
+    <p class="key">This brings us to the <strong>Riemann Hypothesis</strong>: every zero in the critical strip has real part exactly ½, with no exceptions however far up the line you go.</p>
     <p>Computers have checked the first ten trillion or so non-trivial zeros, and all of them are on the line. But a check of finitely many zeros is not a proof, and for 167 years nobody could show that no zero lies off the line further up.</p>
-    <h3>Why not just solve for the zeros?</h3>
-    <p>Chapter 4 gave formulas for the extended function: an alternating sum and the functional equation. For an ordinary equation you would set the formula equal to 0 and rearrange until <i>s</i> stands alone. Neither formula allows that.</p>
-    <p>Take the functional equation first. A product is zero only when one of its factors is zero, so go through them. The powers 2<sup><i>s</i></sup> and π<sup><i>s</i>−1</sup> are never zero, and neither is Γ. The factor sin(π<i>s</i>⁄2) is zero at the even numbers, which gave the trivial zeros. The only factor left is ζ(1 − <i>s</i>), which is the function we were trying to solve in the first place. So for the non-trivial zeros the equation says only this: if <i>s</i> is a zero, then 1 − <i>s</i> is a zero too. Zeros come in pairs mirrored through ½. A zero on the line at real part ½ fits that rule, and so would a pair at real parts 0.3 and 0.7 at the same height. The equation gives the symmetry and says nothing about where the zeros are.</p>
-    <p>That leaves the alternating sum. Setting it to 0 asks for an infinite chain of arrows, like the one in chapter 3, to close up exactly on the centre. The unknown <i>s</i> sits in the exponent of every term, and each term has a different base: 2, 3, 4, 5 and so on. The usual moves of algebra, such as taking a logarithm or substituting one new variable for a repeated piece, need the unknown to appear in one place or in one repeated form. Here it appears in infinitely many unrelated forms, because the rates at which the arrows turn, set by the logarithms of 2, 3, 5 and the other primes, share no common unit. Even the first three terms on their own, 1 − 1⁄2<sup><i>s</i></sup> + 1⁄3<sup><i>s</i></sup> = 0, have no solution that can be written down as a formula.</p>
+    <h3>What the functional equation says about these zeros</h3>
+    <p>The alternating sum could not be solved. The functional equation gave every zero in the left-hand band, so it is worth asking what it gives in the strip.</p>
+    <p>It could be solved on the left only because the factor ζ(1 − <i>s</i>) was already known never to be zero there. Inside the strip that is no longer true. If the real part of <i>s</i> is between 0 and 1, so is the real part of 1 − <i>s</i>, so ζ(1 − <i>s</i>) is the same unknown we are trying to solve for. None of the other four factors is zero inside the strip. So the equation says only this: if <i>s</i> is a zero, then 1 − <i>s</i> is a zero too. Zeros come in pairs mirrored through ½. A zero on the line at real part ½ fits that rule, and so would a pair at real parts 0.3 and 0.7. The equation gives the symmetry and says nothing about where the zeros are.</p>
     <p>So nobody has a formula for the zeros. The heights 14.13…, 21.02…, 25.01… are not known to be expressible through π, square roots or any other familiar numbers. Each one is found by computing ζ along the line and closing in on the place where it crosses zero. That works for as many zeros as there is computer time for, which is how the first ten trillion were checked, but it handles zeros one at a time and can never reach all of them. A proof needs an argument that covers every zero at once without locating any of them.</p>
   </div>
 </section>
