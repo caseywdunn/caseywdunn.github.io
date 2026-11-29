@@ -145,7 +145,7 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
   <div>
     <h1>The Riemann Hypothesis, drawn</h1>
     <p class="small" style="margin-top:-.5rem">Fable 5.2 at the behest of Casey W. Dunn, <a href="mailto:casey.dunn@yale.edu">casey.dunn@yale.edu</a>, <a href="https://dunnlab.org/">https://dunnlab.org/</a><br>28 November 2026</p>
-    <p>One function, ζ, turns a simple sum into a statement about every prime number. The hypothesis says exactly where that function equals zero.</p>
+    <p>One function, ζ, turns a simple sum into a statement about every prime number. The Riemann Hypothesis says exactly where that function equals zero.</p>
     <p>This site explains it with interactive visualizations.</p>
     <p class="small">In the picture: a point climbs a vertical line in the input plane. Its output loops around and passes through zero again and again. That is the whole hypothesis in one picture; the chapters below explain what you’re looking at.</p>
   </div>
@@ -311,6 +311,7 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
     </ul>
     <p>The even numbers in this band are 0, −2, −4, −6, … One of them has to be thrown out. At <i>s</i> = 0 the last factor is ζ(1), which shoots off to infinity, and that cancels the zero of the sine: ζ(0) works out to −½. Every other one survives, so the zeros in this band are exactly −2, −4, −6, …, the trivial zeros from chapter 4. Ordinary algebra found all of them.</p>
     <p><strong>Real part between 0 and 1: infinitely many zeros, and no formula.</strong> This band is called the <strong>critical strip</strong>, and the recipe here is the alternating sum divided by 1 − 2<sup>1−<i>s</i></sup>. A fraction is zero only when its top is zero, so ζ is zero wherever the alternating sum is. It has been known since Riemann’s time that this happens infinitely often in the strip. These are the <strong>non-trivial zeros</strong>.</p>
+    <p>They come in pairs mirrored across the horizontal axis. If ζ is zero at a point at height <i>t</i> above the axis, it is also zero at the point with the same real part at height <i>t</i> below it, wherever in the strip the zero is. This has been known since Riemann’s time and does not depend on the Riemann Hypothesis. It follows from a fact seen in chapter 4: a real input gives a real output. For a function this smooth, that forces the whole map below the axis to be the mirror image of the map above it. So it is enough to know the zeros above the axis, and the heights quoted from here on are all positive.</p>
     <p>Why not solve for them, as we just did on the left? Setting the alternating sum to 0 asks for an infinite chain of arrows, like the one in chapter 3, to close up exactly on the centre. The unknown <i>s</i> sits in the exponent of every term, and each term has a different base: 2, 3, 4, 5 and so on. The usual moves of algebra, such as taking a logarithm or substituting one new variable for a repeated piece, need the unknown to appear in one place or in one repeated form. Here it appears in infinitely many unrelated forms, because the rates at which the arrows turn, set by the logarithms of 2, 3, 5 and the other primes, share no common unit. Even the first three terms on their own, 1 − 1⁄2<sup><i>s</i></sup> + 1⁄3<sup><i>s</i></sup> = 0, have no solution that can be written down as a formula.</p>
     <p>So instead of solving for these zeros we look for them. Below, a vertical line runs up through the strip. Start it at real part ½ and look at the right-hand plane: the output curve swings through the centre, zero, over and over. Then nudge the line sideways with the slider for the real part of the line.</p>
   </div>
@@ -326,12 +327,12 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
   </div>
   <div class="text">
     <p>At exactly ½ the curve hits zero at heights 14.13, 21.02, 25.01, 30.42, … Move the line to 0.45 or 0.55 and the curve passes close to zero each time without reaching it.</p>
-    <p class="key">This brings us to the <strong>Riemann Hypothesis</strong>: every zero in the critical strip has real part exactly ½.</p>
-    <p>Computers have checked the first ten trillion or so non-trivial zeros, and all of them are on the line. But a check of finitely many zeros is not a proof, and for 167 years nobody could show that no zero lies off the line further up.</p>
+    <p class="key">This brings us to the <strong>Riemann Hypothesis</strong>: every zero in the critical strip has real part exactly ½. The vertical line of inputs with real part ½ is called the <strong>critical line</strong>, so the Riemann Hypothesis says that every non-trivial zero lies on the critical line.</p>
+    <p>Computers have checked the first ten trillion or so non-trivial zeros, and all of them are on the critical line. But a check of finitely many zeros is not a proof, and for 167 years nobody could show that no zero lies off the critical line at some greater height.</p>
     <h3>What the functional equation says about these zeros</h3>
     <p>The alternating sum could not be solved. The functional equation gave every zero in the left-hand band, so it is worth asking what it gives in the strip.</p>
-    <p>It could be solved on the left only because the factor ζ(1 − <i>s</i>) was already known never to be zero there. Inside the strip that is no longer true. If the real part of <i>s</i> is between 0 and 1, so is the real part of 1 − <i>s</i>, so ζ(1 − <i>s</i>) is the same unknown we are trying to solve for. None of the other four factors is zero inside the strip. So the equation says only this: if <i>s</i> is a zero, then 1 − <i>s</i> is a zero too. Zeros come in pairs mirrored through ½. A zero on the line at real part ½ fits that rule, and so would a pair at real parts 0.3 and 0.7. The equation gives the symmetry and says nothing about where the zeros are.</p>
-    <p>So nobody has a formula for the zeros. The heights 14.13…, 21.02…, 25.01… are not known to be expressible through π, square roots or any other familiar numbers. Each one is found by computing ζ along the line and closing in on the place where it crosses zero. That works for as many zeros as there is computer time for, which is how the first ten trillion were checked, but it handles zeros one at a time and can never reach all of them. A proof needs an argument that covers every zero at once without locating any of them.</p>
+    <p>It could be solved on the left only because the factor ζ(1 − <i>s</i>) was already known never to be zero there. Inside the strip that is no longer true. If the real part of <i>s</i> is between 0 and 1, so is the real part of 1 − <i>s</i>, so ζ(1 − <i>s</i>) is the same unknown we are trying to solve for. None of the other four factors is zero inside the strip. So the equation says only this: if <i>s</i> is a zero, then 1 − <i>s</i> is a zero too. Zeros come in pairs mirrored through ½. A zero on the critical line fits that rule, and so would a pair at real parts 0.3 and 0.7. The equation gives the symmetry and says nothing about where the zeros are.</p>
+    <p>So nobody has a formula for the zeros. The heights 14.13…, 21.02…, 25.01… are not known to be expressible through π, square roots or any other familiar numbers. Each one is found by computing ζ along the critical line and closing in on the place where it crosses zero. That works for as many zeros as there is computer time for, which is how the first ten trillion were checked, but it handles zeros one at a time and can never reach all of them. A proof needs an argument that covers every zero at once without locating any of them.</p>
   </div>
 </section>
 
@@ -346,7 +347,7 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
     </div>
     <div class="legend" style="margin-top:.7rem"><span><i class="sw" style="background:var(--ink)"></i>actual number of primes</span><span><i class="sw" style="background:var(--accent)"></i>Gauss’s estimate Li(<i>x</i>)</span></div>
     <canvas id="c6a" style="height:240px"></canvas>
-    <div class="legend" style="margin-top:.7rem"><span><i class="sw" style="background:var(--ink)"></i>the miss: actual minus estimate</span><span><i class="sw" style="background:var(--zero);opacity:.45;height:.7em"></i>the band the miss must stay inside if the hypothesis is true (the guarantee starts at 2,657)</span></div>
+    <div class="legend" style="margin-top:.7rem"><span><i class="sw" style="background:var(--ink)"></i>the miss: actual minus estimate</span><span><i class="sw" style="background:var(--zero);opacity:.45;height:.7em"></i>the band the miss must stay inside if the Riemann Hypothesis is true (the guarantee starts at 2,657)</span></div>
     <canvas id="c6a2" style="height:170px"></canvas>
     <div class="read" id="r6a"></div>
   </div>
@@ -374,19 +375,19 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
   </div>
   <div class="text">
     <p>A zero sitting at real part β and height γ contributes a wave whose <em>pitch</em> is set by γ and whose <em>size</em> grows like <i>x</i><sup>β</sup>. The real part of a zero controls how large its wave becomes.</p>
-    <p>If every zero has real part ½, every wave grows like √<i>x</i> and no faster. Then the miss in the prime count is about √<i>x</i>, which is as small as it could possibly be: it is the size of error you would get from flipping fair coins. If even one zero sat further right, its wave would eventually drown out all the others. Try it:</p>
+    <p>If every zero has real part ½, every wave grows like √<i>x</i> and no faster. Then the miss in the prime count is about √<i>x</i>, which is as small as it could possibly be: it is the size of error you would get from flipping fair coins. If even one zero had a real part greater than ½, its wave would eventually drown out all the others. Try it:</p>
   </div>
   <div class="lab" id="lab6c">
     <div class="row">
       <div class="ctl"><label for="be">Move the first zero to real part</label><input id="be" type="range" min="0.5" max="0.9" step="0.005" value="0.5"><output id="beo"></output></div>
-      <button id="behalf">Put it back on the line</button>
+      <button id="behalf">Put it back on the critical line</button>
     </div>
     <div class="legend" style="margin-top:.7rem"><span><i class="sw" style="background:var(--muted)"></i>the real error in the prime staircase, divided by √<i>x</i></span><span><i class="sw" style="background:var(--accent)"></i>what it would be with the zero moved</span></div>
     <canvas id="c6c" style="height:250px"></canvas>
     <div class="read" id="r6c"></div>
   </div>
   <div class="text">
-    <p class="key">So the hypothesis can be said with no complex numbers at all: <strong>the primes are as evenly spread as they can be.</strong> The miss in Gauss’s estimate is never much more than √<i>x</i>. Precisely: for every <i>x</i> above 2,657 it is less than √<i>x</i> · ln <i>x</i> ⁄ 8π. Zeros on the line and a square-root-sized error are the same statement, seen from two sides.</p>
+    <p class="key">So the Riemann Hypothesis can be said with no complex numbers at all: <strong>the primes are as evenly spread as they can be.</strong> The miss in Gauss’s estimate is never much more than √<i>x</i>. Precisely: for every <i>x</i> above 2,657 it is less than √<i>x</i> · ln <i>x</i> ⁄ 8π. Zeros on the critical line and a square-root-sized error are the same statement, seen from two sides.</p>
     <p>That is why so much rests on it. Hundreds of theorems in number theory begin “assuming the Riemann Hypothesis…”, because they need the primes to be this well behaved.</p>
   </div>
 </section>
@@ -396,30 +397,33 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
   <div class="text">
     <p>In November 2026 Levent Alpöge <a href="https://alpo.ge/remark.pdf">announced a proof</a> of the Riemann Hypothesis, found working with the AI system Claude. It is written as a formal proof in the Lean proof assistant, about 17 million lines long. It compiles successfully, which means Lean’s checker has confirmed that every step follows logically from the definitions and the steps before it. That length is not needed: a <a href="https://github.com/lsernau/grh-lean">later Lean version</a> based on this one proves the same theorems much more compactly, in about 300,000 lines in a readable edition and about 76,000 in its shortest form.</p>
     <p>This chapter follows an <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf">expository paper</a> by Michael Rubinstein that explains the argument for the zeta function. The paper is a working draft of a human-readable account of the Lean proof. So far it writes out the first and last parts of the argument in full. For the central inequality it explains the ideas and refers to the Lean proof for the details, which have not yet been written out for human readers. What follows is an outline of the proof strategy, with interactive demonstrations for several steps.</p>
-    <p>Everything that needs proving is inside the critical strip. Chapter 5 settled the other two bands with much older mathematics: there are no zeros where the real part is 1 or more, and where it is 0 or less the only zeros are the trivial ones. What the proof has to show is that the strip contains no zero off the line at real part ½. It does not do that by working inside the strip, though. Its first move turns the statement about the strip into a statement about counting primes, and the rest of the argument is about primes.</p>
+    <p>Everything that needs proving is inside the critical strip. Chapter 5 settled the other two bands with much older mathematics: there are no zeros where the real part is 1 or more, and where it is 0 or less the only zeros are the trivial ones. What the proof has to show is that the strip contains no zero off the critical line. It does not do that by working inside the strip, though. Its first move turns the statement about the strip into a statement about counting primes, and the rest of the argument is about primes.</p>
     <p>The argument has four moves:</p>
     <ol>
-      <li>Restate the hypothesis as a statement about counting primes.</li>
+      <li>Restate the Riemann Hypothesis as a statement about counting primes.</li>
       <li>Count primes with an old idea: a number is at least as large as the product of the primes that divide it, so a limit on the number’s size is a limit on those primes.</li>
       <li>Build a much better object to apply that idea to.</li>
       <li>Balance two sources of error. This is where the ½ comes from.</li>
     </ol>
 
     <h3>Move 1: from zeros to a ceiling on a prime count</h3>
-    <p>Chapter 6 showed that zeros on the line mean a small error in counting primes. The proof uses the reverse direction: if the error is small enough, no zero can be off the line.</p>
-    <p>The error it works with is a smoothed version of the prime staircase from chapter 6, called <i>G</i>(<i>x</i>) in the paper. The smooth trend has already been subtracted, so <i>G</i> is purely the error. Smoothing makes the waves from high zeros fade faster, which makes the formula easier to control.</p>
-    <p>If the hypothesis is true, <i>G</i> stays inside a band about 0.046 × √<i>x</i> wide on either side of a small constant. A zero to the right of the line, at real part β, would add a wave of size <i>x</i><sup>β</sup> and eventually push <i>G</i> out of the band. Here is the real <i>G</i>, computed from the primes up to one million:</p>
+    <p>A non-trivial zero is an input in the critical strip whose output is 0. Chapter 6 showed that if every non-trivial zero has real part exactly ½, then the error in counting primes is small: about √<i>x</i>. The proof uses the reverse direction: if the error is that small, then no non-trivial zero can have a real part other than ½.</p>
+    <p>The quantity the proof works with is called <i>G</i>(<i>x</i>) in the paper. It is built from the prime staircase of chapter 6 in two steps.</p>
+    <p><strong>Step 1: subtract the trend.</strong> On average the staircase climbs along a straight line: at <i>x</i> its height is close to <i>x</i> itself. (The logarithm in Gauss’s estimate belongs to the plain count of primes. This staircase steps up by ln <i>p</i> at each prime power, which cancels it.) Subtract that line and what is left is the error alone: a jagged curve that wobbles around a small constant. Chapter 6 showed that this error is a sum of waves from the zeros, and that the wave from a zero at height γ has size about 2√<i>x</i> ⁄ γ.</p>
+    <p>Those sizes shrink slowly as γ grows, so slowly that added over all the zeros they have no finite total. The error stays small only because the waves keep partly cancelling one another, and cancellation is hard to control.</p>
+    <p><strong>Step 2: change how much each wave counts.</strong> In the staircase a prime power is counted in full the moment <i>x</i> passes it, which is what makes a step. In <i>G</i> it is counted with a weight that is zero when <i>x</i> reaches it and grows gradually afterwards, so each step becomes a corner. This blurs fast wiggles more than slow ones. Every zero still contributes a wave of the same pitch, but its size is divided by a further factor of about γ: about 2√<i>x</i> ⁄ γ² in place of 2√<i>x</i> ⁄ γ. The wave from the first zero, at height 14.13, is cut about 14 times. The wave from the hundredth, at height 236.5, is cut about 237 times.</p>
+    <p>With the new sizes the waves do have a finite total. If the Riemann Hypothesis is true, all of them together come to at most about 0.046 × √<i>x</i>, so <i>G</i> stays inside a band that wide on either side of a small constant. A zero at real part β &gt; ½, to the right of the critical line, would add a wave of size <i>x</i><sup>β</sup> and eventually push <i>G</i> out of the band. Here is the real <i>G</i>, computed from the primes up to one million:</p>
   </div>
   <div class="lab" id="lab7a">
-    <div class="legend"><span><i class="sw" style="background:var(--ink)"></i><i>G</i>(<i>x</i>), measured from its resting value and divided by √<i>x</i></span><span><i class="sw" style="background:var(--zero);opacity:.45;height:.7em"></i>the band it must stay inside if every zero is on the line</span><span><i class="sw" style="background:var(--accent)"></i>the upper edge: the only part the proof needs</span></div>
+    <div class="legend"><span><i class="sw" style="background:var(--ink)"></i><i>G</i>(<i>x</i>) minus the small constant it wobbles around, divided by √<i>x</i></span><span><i class="sw" style="background:var(--zero);opacity:.45;height:.7em"></i>the band <i>G</i>(<i>x</i>) must stay inside if every non-trivial zero has real part exactly ½</span><span><i class="sw" style="background:var(--accent)"></i>the upper edge of the band: the only part the proof needs</span></div>
     <canvas id="c7a" style="height:220px"></canvas>
     <div class="read" id="r7a"></div>
   </div>
   <div class="text">
-    <p>Two facts make the task smaller than it looks.</p>
-    <p>Only a ceiling is needed. The wave from a zero swings both up and down, so a zero off the line would push <i>G</i> above the band as well as below it. Showing that <i>G</i> never rises much above √<i>x</i> is therefore enough. A 1905 theorem of Landau makes this precise.</p>
-    <p>And the ceiling is only needed on certain long stretches of <i>x</i>, not everywhere. Zeros also come in mirror-image pairs across the line, so ruling out zeros to the right of the line rules them out on the left as well.</p>
-    <p class="key">So the hypothesis follows from one statement about primes: on those stretches, <i>G</i>(<i>x</i>) is never much larger than √<i>x</i>. From here on the proof contains no zeros and no complex plane. It is about bounding a count of primes from above.</p>
+    <p>The task is now to prove that <i>G</i>(<i>x</i>) never leaves a band of this kind, since that would rule out every zero off the critical line. Stated that way it means controlling <i>G</i>(<i>x</i>) from above and from below, for every <i>x</i>. Two facts show that much less is needed.</p>
+    <p>Only a ceiling is needed. The wave from a zero swings both up and down, so a zero off the critical line would push <i>G</i> above the band as well as below it. Showing that <i>G</i> never rises much above √<i>x</i> is therefore enough. A 1905 theorem of Landau makes this precise.</p>
+    <p>And the ceiling is only needed on certain long stretches of <i>x</i>, not everywhere. Zeros also come in mirror-image pairs across the critical line, so ruling out zeros with real part greater than ½ rules out zeros with real part less than ½ as well.</p>
+    <p class="key">So the Riemann Hypothesis follows from one statement about primes: on those stretches, <i>G</i>(<i>x</i>) is never much larger than √<i>x</i>. From here on the proof contains no zeros and no complex plane. It is about bounding a count of primes from above.</p>
 
     <h3>Move 2: Chebyshev’s idea</h3>
     <p>In the 1850s Chebyshev found a way to bound a count of primes from above. It rests on one observation: if a whole number is divisible by several different primes, it is at least as large as their product. So a limit on how big a number is also limits the primes that divide it.</p>
@@ -459,7 +463,7 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
   <div class="text">
     <p>This is the mechanism the proof builds on. Differentiating a function of the right arithmetic kind many times produces numbers that primes divide in a regular, predictable way. The lemniscate example has three shortcomings, and the proof repairs each one.</p>
     <ul>
-      <li><strong>Rounding.</strong> One unit of rounding per prime is still too much. The proof differentiates an enormous number of times and subtracts a matching weight, so each prime’s contribution is magnified and the rounding becomes negligible. This step also produces exactly the smoothing used in <i>G</i>.</li>
+      <li><strong>Rounding.</strong> One unit of rounding per prime is still too much. The proof differentiates an enormous number of times and subtracts a matching weight, so each prime’s contribution is magnified and the rounding becomes negligible. This step also produces exactly the gradual weighting used in <i>G</i>.</li>
       <li><strong>Half the primes are missing.</strong> The proof sorts primes into a table according to their remainders, built from two very large auxiliary primes, and averages over shifted copies of the table. Classical theorems about primes in arithmetic progressions then recover all primes.</li>
       <li><strong>The size does not match.</strong> The lemniscate numbers are about twice as large, in logarithm, as the primes dividing them can account for. The proof switches to theta series, which are sums over lattice points with a bell-curve weight. Their derivatives are smaller by a square root, and the sizes then agree to the precision needed.</li>
     </ul>
@@ -479,11 +483,11 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
     <div class="read" id="r7d"></div>
   </div>
   <div class="text">
-    <p>The total is smallest when the two errors are equal, at <i>m</i> = √<i>x</i>, and there the total is about √<i>x</i>. That is the ceiling move 1 asked for. In the proof, the ½ in the hypothesis is the result of balancing these two costs.</p>
+    <p>The total is smallest when the two errors are equal, at <i>m</i> = √<i>x</i>, and there the total is about √<i>x</i>. That is the ceiling move 1 asked for. In the proof, the ½ in the Riemann Hypothesis is the result of balancing these two costs.</p>
     <p>Tick the box to see what a less precise comparison would give. If the accumulated error were <i>m</i>² instead of <i>m</i>, the balance would sit at the cube root of <i>x</i> and the total would be <i>x</i><sup>2⁄3</sup>. The same argument would then only show that no zero has real part above ⅔. The precision of each step in the chain is what makes the difference.</p>
 
     <h3>What has been checked</h3>
-    <p>According to the paper, the Lean proof establishes the hypothesis for the zeta function and for a wider family, the Dirichlet <i>L</i>-functions, by the same construction. A machine-checked proof is strong evidence, because the computer verifies every logical step.</p>
+    <p>According to the paper, the Lean proof establishes the Riemann Hypothesis for the zeta function and for a wider family, the Dirichlet <i>L</i>-functions, by the same construction. A machine-checked proof is strong evidence, because the computer verifies every logical step.</p>
     <p>The human-readable account is still being written. The paper writes out move 1 and the step from the table back to <i>G</i> in full, relying on published theorems. For the central inequality it lists thirteen statements that it takes from the Lean proof and has not yet written out in human-readable form. Mathematicians will also want to confirm that the formal statement says what it should, and to understand why the argument works.</p>
   </div>
 </section>
@@ -491,7 +495,7 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
 <section class="ch" id="after">
   <h2><span class="n">Chapter 8</span>The immediate implications</h2>
   <div class="text">
-    <p>Most mathematicians already expected the Riemann Hypothesis to be true. The numerical evidence was overwhelming, and the hypothesis fits a larger pattern in number theory. So its consequences have been worked out in detail for more than a century, in theorems that begin “assuming the Riemann Hypothesis”.</p>
+    <p>Most mathematicians already expected the Riemann Hypothesis to be true. The numerical evidence was overwhelming, and the Riemann Hypothesis fits a larger pattern in number theory. So its consequences have been worked out in detail for more than a century, in theorems that begin “assuming the Riemann Hypothesis”.</p>
 
     <h3>What changes</h3>
     <p>If the proof stands, those conditional theorems become theorems. Some examples:</p>
@@ -504,14 +508,14 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
     <p>These are statements of certainty. Numbers that had been used with a caveat can now be used without one. Similar hypotheses for larger families of functions are not covered and remain open, and some well-known conditional results depend on those.</p>
 
     <h3>What does not change</h3>
-    <p><strong>Finding primes.</strong> Chapter 6 showed that the zeros, taken all together, determine the primes exactly. That has been known since Riemann, and it never depended on the hypothesis. It did not give a practical way to find primes before, and the proof does not change that, for three reasons.</p>
+    <p><strong>Finding primes.</strong> Chapter 6 showed that the zeros, taken all together, determine the primes exactly. That has been known since Riemann, and it never depended on the Riemann Hypothesis. It did not give a practical way to find primes before, and the proof does not change that, for three reasons.</p>
     <ul>
       <li><strong>The formula needs an enormous number of zeros.</strong> With only the zeros up to some height, the staircase stays blurred, as the slider in chapter 6 shows. To tell whether one particular number near <i>x</i> is prime, the formula needs the zeros up to a height of roughly <i>x</i> itself. For a number with 300 digits that is about 10<sup>300</sup> zeros. About 10<sup>13</sup> have ever been computed.</li>
       <li><strong>The zeros have no formula of their own.</strong> Each one is found by numerical calculation with ζ, and ζ is built from the whole numbers in the first place. The zeros and the primes are two encodings of the same information. Converting one into the other costs more work than finding the primes directly.</li>
       <li><strong>The proof gives only half of each zero’s position.</strong> It says every real part is ½. The information about where the primes are sits in the heights, and the proof does not supply those.</li>
     </ul>
     <p>Testing whether a given number is prime was already fast. Counting the primes below a very large number exactly is still expensive.</p>
-    <p><strong>Cryptography.</strong> Systems such as RSA rely on a different problem: given a number that is the product of two large primes, find those two primes. Finding large primes is easy and always has been; it is how the keys are made. The hard part is working out which two were multiplied together, and even a complete list of primes would not help, because there are far too many candidates to try. The hypothesis describes how evenly the primes are spread, and that gives no method for factoring. Cryptographic practice already assumed the primes behave as the hypothesis predicts. Anything that could be computed by assuming the hypothesis could already be computed by anyone willing to assume it.</p>
+    <p><strong>Cryptography.</strong> Systems such as RSA rely on a different problem: given a number that is the product of two large primes, find those two primes. Finding large primes is easy and always has been; it is how the keys are made. The hard part is working out which two were multiplied together, and even a complete list of primes would not help, because there are far too many candidates to try. The Riemann Hypothesis describes how evenly the primes are spread, and that gives no method for factoring. Cryptographic practice already assumed the primes behave as the Riemann Hypothesis predicts. Anything that could be computed by assuming the Riemann Hypothesis could already be computed by anyone willing to assume it.</p>
 
     <h3>What may matter most</h3>
     <p>The larger effect is likely to come from how the proof works. It combines parts of mathematics that had not been joined in this way: Chebyshev’s comparison of divisibility with size, theta series, the geometry of lattices, and the theory of Galois representations. The same construction handles a whole family of functions at once. Methods that settle a problem of this age usually reach other problems, although which ones is not yet known.</p>
@@ -1150,7 +1154,7 @@ if (!REDUCED) new IntersectionObserver(es => es.forEach(e => { if (e.isIntersect
     curve(F, 900, i => xs[i], (x, i) => base[i], F.t.muted, 1.4);
     if (b > 0.5) curve(F, 900, i => xs[i], (x, i) => hyp[i], F.t.accent, 2.2); F.done();
     const amp = 2 * Math.pow(1e6, b - 0.5) / Math.hypot(b, g1);
-    $('#r6c').innerHTML = b > 0.5 ? `With a zero at real part ${b.toFixed(3)}, its wave alone reaches <b>${amp.toFixed(1)} × √<i>x</i></b> by one million and <b>${(2 * Math.pow(1e12, b - 0.5) / Math.hypot(b, g1)).toFixed(0)} × √<i>x</i></b> by one trillion, and keeps growing. <span class="dim">(Illustration only. A real off-line zero would come with mirror-image partners; they don’t change the picture.)</span>` : 'All zeros on the line: the error, measured in units of √<i>x</i>, stays small across the whole range shown. Slide right to push one zero off the line.';
+    $('#r6c').innerHTML = b > 0.5 ? `With a zero at real part ${b.toFixed(3)}, its wave alone reaches <b>${amp.toFixed(1)} × √<i>x</i></b> by one million and <b>${(2 * Math.pow(1e12, b - 0.5) / Math.hypot(b, g1)).toFixed(0)} × √<i>x</i></b> by one trillion, and keeps growing. <span class="dim">(Illustration only. A real off-line zero would come with mirror-image partners; they don’t change the picture.)</span>` : 'All zeros on the critical line: the error, measured in units of √<i>x</i>, stays small across the whole range shown. Slide right to push one zero off the critical line.';
   };
   be.oninput = draw; $('#behalf').onclick = () => { be.value = 0.5; draw(); }; watch(c, draw);
 })();
@@ -1229,7 +1233,7 @@ if (!REDUCED) new IntersectionObserver(es => es.forEach(e => { if (e.isIntersect
   const T = { lab1: 'The sum, one term at a time', lab1b: 'Inputs and outputs on two number lines', lab2: 'Which numbers the product has reached',
     lab3a: 'The sum for a complex input, as a chain of arrows', lab3: 'Drawing on the input plane, where the sum works',
     lab4: 'The same map with and without the wall', lab4c: 'The extended function on the whole plane', lab4d: 'The negative horizontal axis, with the output magnified', lab4b: 'ζ on the horizontal axis as an ordinary graph',
-    lab5: 'A vertical line through the critical strip', lab6a: 'Counting primes against Gauss’s estimate', lab6b: 'Building the prime staircase from zeros', lab6c: 'Moving one zero off the line',
+    lab5: 'A vertical line through the critical strip', lab6a: 'Counting primes against Gauss’s estimate', lab6b: 'Building the prime staircase from zeros', lab6c: 'Moving one zero off the critical line',
     lab7a: 'The smoothed error <i>G</i>(<i>x</i>) and its band', lab7b: 'Primes between <i>n</i> and 2<i>n</i>', lab7c: 'How often a prime divides the lemniscate derivatives', lab7d: 'Balancing the two errors' };
   document.querySelectorAll('section.ch').forEach((sec, i) => sec.querySelectorAll('.lab').forEach((lab, k) => {
     const n = `Figure ${i + 1}.${k + 1}`; lab.prepend(el('div', 'figcap', `<b>${n}.</b> ${T[lab.id] || ''}`)); lab.setAttribute('role', 'group'); lab.setAttribute('aria-label', n);
