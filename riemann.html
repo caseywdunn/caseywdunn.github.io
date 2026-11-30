@@ -191,7 +191,7 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
   <div class="text">
     <p>Euler noticed that the sum over <em>all</em> whole numbers can be rewritten as a product with one factor for each <em>prime</em>:</p>
     <div class="formula">ζ(<i>s</i>) = <span class="fr"><span>1</span><span>1 − 2<sup>−<i>s</i></sup></span></span> × <span class="fr"><span>1</span><span>1 − 3<sup>−<i>s</i></sup></span></span> × <span class="fr"><span>1</span><span>1 − 5<sup>−<i>s</i></sup></span></span> × <span class="fr"><span>1</span><span>1 − 7<sup>−<i>s</i></sup></span></span> × ⋯</div>
-    <p>Why it works: every whole number is a product of primes in exactly one way. The factor for the prime 2 accounts for 1, 2, 4, 8, …; the factor for 3 accounts for 1, 3, 9, …; multiply the two and you get every number built from 2s and 3s, each exactly once. Switch primes on below and watch which numbers the product has “reached”.</p>
+    <p>Why it works: every whole number is a product of primes in exactly one way. The factor for the prime 2 accounts for 1, 2, 4, 8, …; the factor for 3 accounts for 1, 3, 9, …; multiply the two and you get every number built from 2s and 3s, each exactly once. For a full explanation of how Euler went from the original sum to the product over primes, see <a href="https://youtu.be/yCZgKep5iBc?t=1126">this video</a>. Switch primes on below and watch which numbers the product has “reached”.</p>
   </div>
   <div class="lab" id="lab2">
     <div class="row">
@@ -220,7 +220,7 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;fo
     <p>The sum only settles when the real part of <i>s</i> is bigger than 1, so everything to the left of that is greyed out for now.</p>
     <h3>How the sum works for a complex number</h3>
     <p>In chapter 1 each term 1⁄<i>n<sup>s</sup></i> was a block of a certain length, and the blocks were laid end to end along a line. With a complex <i>s</i>, each term becomes an arrow in the output plane, and the arrows are placed tip to tail.</p>
-    <p>The two parts of <i>s</i> do two different jobs. The real part sets the <em>length</em> of each arrow, exactly as before: arrow <i>n</i> has length 1⁄<i>n</i> raised to the real part. The imaginary part sets the <em>direction</em>: arrow <i>n</i> is turned by an angle equal to the imaginary part times ln <i>n</i>. Each arrow is turned a little further than the one before, so the chain curls.</p>
+    <p>The two parts of <i>s</i> do two different jobs. The real part sets the <em>length</em> of each arrow, exactly as before: arrow <i>n</i> has length 1⁄<i>n</i> raised to the real part. The imaginary part sets the <em>direction</em>: arrow <i>n</i> is turned by an angle equal to the imaginary part times ln <i>n</i>. Each arrow is turned a little further than the one before, so the chain curls. For an explanation of why the imaginary part turns the arrows, see <a href="https://youtu.be/sD0NjbwqlYw?t=220">this video</a>.</p>
     <p>When the real part is bigger than 1, the arrows shrink quickly enough that the curl closes in on a single point. That point is ζ(<i>s</i>).</p>
   </div>
   <div class="lab" id="lab3a">
